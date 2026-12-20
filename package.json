@@ -1,5 +1,5 @@
 {
-  "name": "modulo-4-vet-care",
+  "name": "vet.care",
   "version": "1.0.0",
   "description": "Aplicación de cuidado veterinario en NativeScript con Redux, cámara, social-share, toast, Firebase y Google Maps",
   "main": "app/app.ts",
