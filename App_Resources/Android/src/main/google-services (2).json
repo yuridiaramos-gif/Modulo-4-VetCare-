@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "377839731247",
+    "project_id": "vetcare-d69c5",
+    "storage_bucket": "vetcare-d69c5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377839731247:android:315eb08a5a3cc666487cda",
+        "android_client_info": {
+          "package_name": "vet.care"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnxrsc-1P2JhvVXtW8r6llry68O8Y-MLg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
